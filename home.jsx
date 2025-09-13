@@ -15,7 +15,6 @@ function BedtimeStoryApp() {
     const data = await response.json();
     setStory(data.story);
   };
-
   return (
     <div className="p-6 max-w-lg mx-auto">
       <h1 className="text-xl font-bold">✨ Bedtime Story Generator</h1>
